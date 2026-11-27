@@ -1,0 +1,21 @@
+/* Cores exatas extraídas do styles.css original (oklch) */
+:root {
+  --background: oklch(0.207681914 0.039824319 265.754874095);
+  --foreground: oklch(0.984151863 0.003412665 247.857543981);
+  --card: oklch(0.25 0.04 265.75);
+  --card-foreground: var(--foreground);
+  --primary: oklch(0.510573100 0.230053369 276.965634699);
+  --primary-foreground: var(--foreground);
+  --secondary: oklch(0.76 0.12 276.97);
+  --secondary-foreground: var(--background);
+  --muted: oklch(0.29 0.04 265.75);
+  --muted-foreground: oklch(0.79 0.02 265.75);
+  --border: oklch(0.36 0.04 265.75);
+
+  --radius: 0.5rem;
+  --font-sans: "Space Grotesk", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+
+  --gradient-brand: var(--primary);
+  --transition: 0.3s ease;
+}

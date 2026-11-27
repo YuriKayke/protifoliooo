@@ -1,0 +1,11 @@
+.site-footer {
+  position: relative;
+  z-index: 10;
+  border-top: 1px solid var(--border);
+  padding: 3rem 1.5rem;
+  text-align: center;
+}
+
+.footer-name { font-size: 1.25rem; font-weight: 700; color: var(--foreground); }
+.footer-role { color: var(--muted-foreground); margin-top: 0.25rem; }
+.footer-quote { margin-top: 1rem; font-weight: 600; }
